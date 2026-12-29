@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Makerfaire Luxembourg 2026"
-date:   2026-12-29 10:20:07
+date:   2026-12-11 10:20:07
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:07
+last_modified_at:  2026-12-11 10:20:07
 excerpt: "Am 24. und 25. Oktober waren wir wieder auf der Makerfaire Luxembourg."
 categories: events
 tags:  Back
