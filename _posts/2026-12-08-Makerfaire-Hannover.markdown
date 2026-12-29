@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Makerfaire Hannover"
-date:   2026-12-29 10:20:03
+date:   2026-12-08 10:20:03
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:03
+last_modified_at:  2026-12-08 10:20:03
 excerpt: "Am 15./16. August waren wir auf der Makerfaire Hannover."
 categories: events
 tags:  Back
