@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Bahnhofsfest Raeren"
-date:   2026-12-29 10:20:05
+date:   2026-12-05 10:20:05
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:05
+last_modified_at:  2026-12-05 10:20:05
 excerpt: "Am 13./14. Juni waren wir beim Bahnhofsfest Raeren mit dabei."
 categories: events
 tags:  Back
