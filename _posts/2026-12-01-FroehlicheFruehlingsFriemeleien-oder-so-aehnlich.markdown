@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "FröhlicheFrühlingsFriemeleien (oder so ähnlich)"
-date:   2026-12-29 10:20:29
+date:   2026-12-01 10:20:29
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:29
+last_modified_at:  2026-12-01 10:20:29
 excerpt: "Gemeinsame Bastelaktion Nr.1"
 categories: events
 tags:  Back
