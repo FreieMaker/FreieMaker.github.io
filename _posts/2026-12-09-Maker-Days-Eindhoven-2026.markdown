@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Maker Days Eindhoven 2026"
-date:   2026-12-29 10:20:05
+date:   2026-12-09 10:20:05
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:05
+last_modified_at:  2026-12-09 10:20:05
 excerpt: "Am 12./13. September war dann Maker Days Eindhoven"
 categories: events
 tags:  Back
