@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "24. Juli Summer-Show&Tell (Sommergrillen)"
-date:   2026-12-29 10:22:07
+date:   2026-12-07 10:22:07
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:22:07
+last_modified_at:  2026-12-07 10:22:07
 excerpt: "Am 24. Juli haben wir unser Summer-Show&Tell veranstaltet."
 categories: events
 tags:  Back
