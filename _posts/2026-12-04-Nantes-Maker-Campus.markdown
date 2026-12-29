@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Nantes Maker Campus"
-date:   2026-12-29 10:20:00
+date:   2026-12-04 10:20:00
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:00
+last_modified_at:  2026-12-04 10:20:00
 excerpt: "Am 5.-7. Juni waren wir auf dem Nantes Maker Campus vertreten."
 categories: events
 tags:  Back
