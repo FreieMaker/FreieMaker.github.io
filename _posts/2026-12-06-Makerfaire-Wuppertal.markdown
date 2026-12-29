@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Makerfaire Wuppertal"
-date:   2026-12-29 10:20:12
+date:   2026-12-06 10:20:12
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:12
+last_modified_at:  2026-12-06 10:20:12
 excerpt: "Am 26. Juni waren wir auf der Makerfaire Wuppertal"
 categories: events
 tags:  Back
