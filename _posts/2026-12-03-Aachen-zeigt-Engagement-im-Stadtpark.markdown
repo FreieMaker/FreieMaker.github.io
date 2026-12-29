@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Aachen zeigt Engagement im Stadtpark"
-date:   2026-12-29 10:22:06
+date:   2026-12-03 10:22:06
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:22:06
+last_modified_at:  2026-12-03 10:22:06
 excerpt: "Am 30. Mai war Aachen zeigt Engagement im Stadtpark. Wir waren natürlich auch dabei."
 categories: events
 tags:  Back
