@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Adventskalenderbasteln 2026"
-date:   2026-12-29 10:20:07
+date:   2026-12-12 10:20:07
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:07
+last_modified_at:  2026-12-12 10:20:07
 excerpt: "Am 29.November gabs dann als letzte grössere Aktion im Jahr das Adventskalenderbasteln (abseits OpenlabDay, Repaircafe, Vollversammlung und der LabAix-Weihnachtsfeier ^^)"
 categories: events
 tags:  Back
