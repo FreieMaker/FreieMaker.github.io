@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Makerfaire Trieste"
-date:   2026-12-29 10:20:06
+date:   2026-12-02 10:20:06
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:20:06
+last_modified_at:  2026-12-02 10:20:06
 excerpt: "Am 9./10. Mai 2026 waren wir wieder auf der Makerfaire Trieste."
 categories: events
 tags:  Back
