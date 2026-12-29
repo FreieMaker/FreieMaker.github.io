@@ -1,9 +1,9 @@
 ---
 layout: post
 title:  "Herbstgrillen 2026"
-date:   2026-12-29 10:21:30
+date:   2026-12-10 10:21:30
 author: "Jan Thar"
-last_modified_at:  2026-12-29 10:21:30
+last_modified_at:  2026-12-10 10:21:30
 excerpt: "Am 2. Oktober haben wir dann noch mal ein Herbstgrillen veranstaltet."
 categories: events
 tags:  Back
